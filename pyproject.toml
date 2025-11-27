@@ -1,0 +1,17 @@
+[project]
+name = "machine-learning-auto-ates"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gdal",
+    "joblib>=1.5.2",
+    "matplotlib>=3.10.7",
+    "numpy==1.26",
+    "rasterio>=1.4.3",
+    "scikit-learn>=1.7.2",
+]
+
+[tool.uv.sources]
+gdal = { path = "GDAL-3.9.2-cp312-cp312-win_amd64.whl" }
